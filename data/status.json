@@ -1,14 +1,42 @@
 {
   "counts": {
-    "advisories": 1,
-    "delayed_airports": 0,
-    "findings": 0
+    "advisories": 5,
+    "delayed_airports": 11,
+    "findings": 3
   },
-  "delayed_airports": [],
-  "feed_updated": "Sun Nov 29 11:01:14 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-11-29T05:02:02.924013-06:00",
-  "generated_at_utc": "2026-11-29T11:02:02Z",
+  "delayed_airports": [
+    "APF",
+    "FLL",
+    "FMY",
+    "MCO",
+    "ONT",
+    "OPF",
+    "RSW",
+    "SFO",
+    "SRQ",
+    "SUA",
+    "TPA"
+  ],
+  "feed_updated": "Sun Nov 29 19:16:59 2026 GMT",
+  "findings": [
+    {
+      "evidence": "Ground Stop Programs: DJT airport volume",
+      "rule": "ground_stop_keyword",
+      "severity": "critical"
+    },
+    {
+      "evidence": "delayed airports: APF, FLL, FMY, MCO, ONT, OPF, RSW, SFO, SRQ, SUA, TPA",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    },
+    {
+      "evidence": "ARTCC centers mentioned: ZJX",
+      "rule": "center_named",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-11-29T13:17:58.143868-06:00",
+  "generated_at_utc": "2026-11-29T19:17:58Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -17,5 +45,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "GROUND_STOP_PATTERN"
 }
