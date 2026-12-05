@@ -1,31 +1,20 @@
 {
   "counts": {
-    "advisories": 4,
-    "delayed_airports": 5,
-    "findings": 2
+    "advisories": 3,
+    "delayed_airports": 0,
+    "findings": 1
   },
-  "delayed_airports": [
-    "ATL",
-    "IAH",
-    "ORD",
-    "PHX",
-    "SEA"
-  ],
-  "feed_updated": "Fri Dec 4 17:18:19 2026 GMT",
+  "delayed_airports": [],
+  "feed_updated": "Sat Dec 5 00:03:40 2026 GMT",
   "findings": [
     {
-      "evidence": "Ground Stop Programs: ATL thunderstorms",
+      "evidence": "Ground Stop Programs: PHX thunderstorms",
       "rule": "ground_stop_keyword",
       "severity": "critical"
-    },
-    {
-      "evidence": "delayed airports: ATL, IAH, ORD, PHX, SEA",
-      "rule": "multi_airport_delays",
-      "severity": "elevated"
     }
   ],
-  "generated_at_ct": "2026-12-04T11:18:44.593634-06:00",
-  "generated_at_utc": "2026-12-04T17:18:44Z",
+  "generated_at_ct": "2026-12-04T18:04:11.845040-06:00",
+  "generated_at_utc": "2026-12-05T00:04:11Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
