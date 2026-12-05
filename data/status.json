@@ -1,23 +1,14 @@
 {
   "counts": {
-    "advisories": 2,
-    "delayed_airports": 2,
-    "findings": 1
+    "advisories": 1,
+    "delayed_airports": 0,
+    "findings": 0
   },
-  "delayed_airports": [
-    "DEN",
-    "ORD"
-  ],
-  "feed_updated": "Sat Dec 5 16:56:09 2026 GMT",
-  "findings": [
-    {
-      "evidence": "ARTCC centers mentioned: ZDV",
-      "rule": "center_named",
-      "severity": "elevated"
-    }
-  ],
-  "generated_at_ct": "2026-12-05T10:56:53.276825-06:00",
-  "generated_at_utc": "2026-12-05T16:56:53Z",
+  "delayed_airports": [],
+  "feed_updated": "Sat Dec 5 23:01:42 2026 GMT",
+  "findings": [],
+  "generated_at_ct": "2026-12-05T17:02:06.233322-06:00",
+  "generated_at_utc": "2026-12-05T23:02:06Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -26,5 +17,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "WATCH"
+  "verdict": "OK"
 }
