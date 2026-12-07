@@ -6,25 +6,25 @@
   },
   "delayed_airports": [
     "ATL",
+    "ORD",
     "SAN",
-    "TEB",
-    "YYZ"
+    "SFO"
   ],
-  "feed_updated": "Sun Dec 6 21:25:59 2026 GMT",
+  "feed_updated": "Mon Dec 7 02:49:10 2026 GMT",
   "findings": [
     {
-      "evidence": "Ground Stop Programs: TEB VOLUME",
+      "evidence": "Ground Stop Programs: CLT thunderstorms",
       "rule": "ground_stop_keyword",
       "severity": "critical"
     },
     {
-      "evidence": "delayed airports: ATL, SAN, TEB, YYZ",
+      "evidence": "delayed airports: ATL, ORD, SAN, SFO",
       "rule": "multi_airport_delays",
       "severity": "elevated"
     }
   ],
-  "generated_at_ct": "2026-12-06T15:26:47.222170-06:00",
-  "generated_at_utc": "2026-12-06T21:26:47Z",
+  "generated_at_ct": "2026-12-06T20:49:58.277337-06:00",
+  "generated_at_utc": "2026-12-07T02:49:58Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
