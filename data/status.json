@@ -1,14 +1,29 @@
 {
   "counts": {
-    "advisories": 1,
-    "delayed_airports": 0,
-    "findings": 0
+    "advisories": 3,
+    "delayed_airports": 3,
+    "findings": 2
   },
-  "delayed_airports": [],
-  "feed_updated": "Sun Dec 13 07:26:16 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-12-13T01:26:27.431053-06:00",
-  "generated_at_utc": "2026-12-13T07:26:27Z",
+  "delayed_airports": [
+    "DFW",
+    "FLL",
+    "MIA"
+  ],
+  "feed_updated": "Sun Dec 13 23:01:46 2026 GMT",
+  "findings": [
+    {
+      "evidence": "Ground Stop Programs: MIA thunderstorms; AUS thunderstorms",
+      "rule": "ground_stop_keyword",
+      "severity": "critical"
+    },
+    {
+      "evidence": "delayed airports: DFW, FLL, MIA",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-12-13T17:02:11.156430-06:00",
+  "generated_at_utc": "2026-12-13T23:02:11Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -17,5 +32,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "GROUND_STOP_PATTERN"
 }
