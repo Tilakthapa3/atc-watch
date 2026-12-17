@@ -1,31 +1,24 @@
 {
   "counts": {
     "advisories": 4,
-    "delayed_airports": 5,
-    "findings": 2
+    "delayed_airports": 3,
+    "findings": 1
   },
   "delayed_airports": [
     "BOS",
-    "EWR",
-    "IAD",
-    "JFK",
-    "LGA"
+    "LGA",
+    "MEM"
   ],
-  "feed_updated": "Wed Dec 16 22:39:56 2026 GMT",
+  "feed_updated": "Thu Dec 17 02:51:14 2026 GMT",
   "findings": [
     {
-      "evidence": "Ground Stop Programs: IAD wind",
-      "rule": "ground_stop_keyword",
-      "severity": "critical"
-    },
-    {
-      "evidence": "delayed airports: BOS, EWR, IAD, JFK, LGA",
+      "evidence": "delayed airports: BOS, LGA, MEM",
       "rule": "multi_airport_delays",
       "severity": "elevated"
     }
   ],
-  "generated_at_ct": "2026-12-16T16:40:11.520583-06:00",
-  "generated_at_utc": "2026-12-16T22:40:11Z",
+  "generated_at_ct": "2026-12-16T20:51:23.997165-06:00",
+  "generated_at_utc": "2026-12-17T02:51:23Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -34,5 +27,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "GROUND_STOP_PATTERN"
+  "verdict": "WATCH"
 }
