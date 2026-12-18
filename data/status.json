@@ -1,14 +1,26 @@
 {
   "counts": {
-    "advisories": 2,
-    "delayed_airports": 0,
-    "findings": 0
+    "advisories": 4,
+    "delayed_airports": 5,
+    "findings": 1
   },
-  "delayed_airports": [],
-  "feed_updated": "Fri Dec 18 11:03:14 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-12-18T05:03:41.427035-06:00",
-  "generated_at_utc": "2026-12-18T11:03:41Z",
+  "delayed_airports": [
+    "ASE",
+    "FLL",
+    "MIA",
+    "SEA",
+    "TEB"
+  ],
+  "feed_updated": "Fri Dec 18 16:46:51 2026 GMT",
+  "findings": [
+    {
+      "evidence": "delayed airports: ASE, FLL, MIA, SEA, TEB",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-12-18T10:47:49.665952-06:00",
+  "generated_at_utc": "2026-12-18T16:47:49Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -17,5 +29,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "WATCH"
 }
