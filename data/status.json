@@ -1,31 +1,14 @@
 {
   "counts": {
-    "advisories": 5,
-    "delayed_airports": 5,
-    "findings": 2
+    "advisories": 2,
+    "delayed_airports": 0,
+    "findings": 0
   },
-  "delayed_airports": [
-    "ASE",
-    "FLL",
-    "OPF",
-    "RSW",
-    "TEB"
-  ],
-  "feed_updated": "Sat Dec 19 19:40:39 2026 GMT",
-  "findings": [
-    {
-      "evidence": "Ground Stop Programs: RIL airport volume",
-      "rule": "ground_stop_keyword",
-      "severity": "critical"
-    },
-    {
-      "evidence": "delayed airports: ASE, FLL, OPF, RSW, TEB",
-      "rule": "multi_airport_delays",
-      "severity": "elevated"
-    }
-  ],
-  "generated_at_ct": "2026-12-19T13:41:05.458909-06:00",
-  "generated_at_utc": "2026-12-19T19:41:05Z",
+  "delayed_airports": [],
+  "feed_updated": "Sat Dec 19 22:35:03 2026 GMT",
+  "findings": [],
+  "generated_at_ct": "2026-12-19T16:35:36.994554-06:00",
+  "generated_at_utc": "2026-12-19T22:35:36Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -34,5 +17,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "GROUND_STOP_PATTERN"
+  "verdict": "OK"
 }
