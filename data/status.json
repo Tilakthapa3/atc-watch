@@ -1,14 +1,17 @@
 {
   "counts": {
-    "advisories": 3,
-    "delayed_airports": 0,
+    "advisories": 4,
+    "delayed_airports": 2,
     "findings": 0
   },
-  "delayed_airports": [],
-  "feed_updated": "Sat Dec 19 11:01:28 2026 GMT",
+  "delayed_airports": [
+    "ASE",
+    "TEB"
+  ],
+  "feed_updated": "Sat Dec 19 15:54:51 2026 GMT",
   "findings": [],
-  "generated_at_ct": "2026-12-19T05:02:02.171088-06:00",
-  "generated_at_utc": "2026-12-19T11:02:02Z",
+  "generated_at_ct": "2026-12-19T09:55:45.492882-06:00",
+  "generated_at_utc": "2026-12-19T15:55:45Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
