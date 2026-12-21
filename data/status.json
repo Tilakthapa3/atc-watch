@@ -1,30 +1,22 @@
 {
   "counts": {
-    "advisories": 4,
-    "delayed_airports": 4,
-    "findings": 2
+    "advisories": 3,
+    "delayed_airports": 1,
+    "findings": 1
   },
   "delayed_airports": [
-    "ASE",
-    "MIA",
-    "SFO",
-    "SRQ"
+    "SFO"
   ],
-  "feed_updated": "Mon Dec 21 00:37:24 2026 GMT",
+  "feed_updated": "Mon Dec 21 06:25:26 2026 GMT",
   "findings": [
     {
       "evidence": "Ground Stop Programs: SEA snow or ice",
       "rule": "ground_stop_keyword",
       "severity": "critical"
-    },
-    {
-      "evidence": "delayed airports: ASE, MIA, SFO, SRQ",
-      "rule": "multi_airport_delays",
-      "severity": "elevated"
     }
   ],
-  "generated_at_ct": "2026-12-20T18:38:24.185706-06:00",
-  "generated_at_utc": "2026-12-21T00:38:24Z",
+  "generated_at_ct": "2026-12-21T00:25:35.536602-06:00",
+  "generated_at_utc": "2026-12-21T06:25:35Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
