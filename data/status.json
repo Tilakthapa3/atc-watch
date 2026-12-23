@@ -1,17 +1,24 @@
 {
   "counts": {
-    "advisories": 3,
-    "delayed_airports": 2,
-    "findings": 0
+    "advisories": 4,
+    "delayed_airports": 3,
+    "findings": 1
   },
   "delayed_airports": [
     "FLL",
-    "IAH"
+    "LAS",
+    "MEM"
   ],
-  "feed_updated": "Tue Dec 22 23:11:12 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-12-22T17:11:23.625888-06:00",
-  "generated_at_utc": "2026-12-22T23:11:23Z",
+  "feed_updated": "Wed Dec 23 03:21:28 2026 GMT",
+  "findings": [
+    {
+      "evidence": "delayed airports: FLL, LAS, MEM",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-12-22T21:22:06.971306-06:00",
+  "generated_at_utc": "2026-12-23T03:22:06Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -20,5 +27,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "WATCH"
 }
