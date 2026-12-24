@@ -1,27 +1,14 @@
 {
   "counts": {
-    "advisories": 4,
-    "delayed_airports": 6,
-    "findings": 1
+    "advisories": 2,
+    "delayed_airports": 0,
+    "findings": 0
   },
-  "delayed_airports": [
-    "ASE",
-    "FLL",
-    "MSP",
-    "ORD",
-    "RSW",
-    "TPA"
-  ],
-  "feed_updated": "Thu Dec 24 02:45:07 2026 GMT",
-  "findings": [
-    {
-      "evidence": "delayed airports: ASE, FLL, MSP, ORD, RSW, TPA",
-      "rule": "multi_airport_delays",
-      "severity": "elevated"
-    }
-  ],
-  "generated_at_ct": "2026-12-23T20:46:06.456698-06:00",
-  "generated_at_utc": "2026-12-24T02:46:06Z",
+  "delayed_airports": [],
+  "feed_updated": "Thu Dec 24 09:59:25 2026 GMT",
+  "findings": [],
+  "generated_at_ct": "2026-12-24T03:59:46.365569-06:00",
+  "generated_at_utc": "2026-12-24T09:59:46Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -30,5 +17,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "WATCH"
+  "verdict": "OK"
 }
