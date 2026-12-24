@@ -1,27 +1,27 @@
 {
   "counts": {
-    "advisories": 5,
+    "advisories": 4,
     "delayed_airports": 6,
     "findings": 1
   },
   "delayed_airports": [
     "ASE",
-    "ATL",
-    "JFK",
+    "FLL",
     "MSP",
-    "PHX",
-    "RSW"
+    "ORD",
+    "RSW",
+    "TPA"
   ],
-  "feed_updated": "Wed Dec 23 22:14:34 2026 GMT",
+  "feed_updated": "Thu Dec 24 02:45:07 2026 GMT",
   "findings": [
     {
-      "evidence": "delayed airports: ASE, ATL, JFK, MSP, PHX, RSW",
+      "evidence": "delayed airports: ASE, FLL, MSP, ORD, RSW, TPA",
       "rule": "multi_airport_delays",
       "severity": "elevated"
     }
   ],
-  "generated_at_ct": "2026-12-23T16:15:04.089147-06:00",
-  "generated_at_utc": "2026-12-23T22:15:04Z",
+  "generated_at_ct": "2026-12-23T20:46:06.456698-06:00",
+  "generated_at_utc": "2026-12-24T02:46:06Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
