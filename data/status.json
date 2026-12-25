@@ -1,14 +1,17 @@
 {
   "counts": {
-    "advisories": 2,
-    "delayed_airports": 0,
+    "advisories": 3,
+    "delayed_airports": 2,
     "findings": 0
   },
-  "delayed_airports": [],
-  "feed_updated": "Fri Dec 25 09:32:02 2026 GMT",
+  "delayed_airports": [
+    "MIA",
+    "SAN"
+  ],
+  "feed_updated": "Fri Dec 25 16:52:11 2026 GMT",
   "findings": [],
-  "generated_at_ct": "2026-12-25T03:32:48.325365-06:00",
-  "generated_at_utc": "2026-12-25T09:32:48Z",
+  "generated_at_ct": "2026-12-25T10:52:31.452258-06:00",
+  "generated_at_utc": "2026-12-25T16:52:31Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
