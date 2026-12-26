@@ -5,10 +5,10 @@
     "findings": 0
   },
   "delayed_airports": [],
-  "feed_updated": "Fri Dec 25 21:53:15 2026 GMT",
+  "feed_updated": "Sat Dec 26 02:07:17 2026 GMT",
   "findings": [],
-  "generated_at_ct": "2026-12-25T15:53:38.304707-06:00",
-  "generated_at_utc": "2026-12-25T21:53:38Z",
+  "generated_at_ct": "2026-12-25T20:08:05.470637-06:00",
+  "generated_at_utc": "2026-12-26T02:08:05Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
