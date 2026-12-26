@@ -1,29 +1,35 @@
 {
   "counts": {
     "advisories": 4,
-    "delayed_airports": 8,
+    "delayed_airports": 14,
     "findings": 1
   },
   "delayed_airports": [
+    "APF",
     "ASE",
     "EGE",
+    "FLL",
+    "FMY",
     "HDN",
-    "MIA",
+    "HPN",
     "RIL",
+    "RSW",
     "SFO",
+    "SUA",
     "TEB",
-    "TEX"
+    "TEX",
+    "TPA"
   ],
-  "feed_updated": "Sat Dec 26 15:20:12 2026 GMT",
+  "feed_updated": "Sat Dec 26 19:36:21 2026 GMT",
   "findings": [
     {
-      "evidence": "delayed airports: ASE, EGE, HDN, MIA, RIL, SFO, TEB, TEX",
+      "evidence": "delayed airports: APF, ASE, EGE, FLL, FMY, HDN, HPN, RIL, RSW, SFO, SUA, TEB, TEX, TPA",
       "rule": "multi_airport_delays",
       "severity": "elevated"
     }
   ],
-  "generated_at_ct": "2026-12-26T09:20:58.879231-06:00",
-  "generated_at_utc": "2026-12-26T15:20:58Z",
+  "generated_at_ct": "2026-12-26T13:37:13.774231-06:00",
+  "generated_at_utc": "2026-12-26T19:37:13Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
