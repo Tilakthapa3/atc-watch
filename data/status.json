@@ -1,14 +1,34 @@
 {
   "counts": {
-    "advisories": 1,
-    "delayed_airports": 0,
-    "findings": 0
+    "advisories": 4,
+    "delayed_airports": 13,
+    "findings": 1
   },
-  "delayed_airports": [],
-  "feed_updated": "Sun Dec 27 09:28:35 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-12-27T03:29:24.930861-06:00",
-  "generated_at_utc": "2026-12-27T09:29:24Z",
+  "delayed_airports": [
+    "APF",
+    "ASE",
+    "EGE",
+    "FLL",
+    "HDN",
+    "HPN",
+    "IAH",
+    "MIA",
+    "OPF",
+    "RIL",
+    "SFO",
+    "SUA",
+    "TEX"
+  ],
+  "feed_updated": "Sun Dec 27 16:33:57 2026 GMT",
+  "findings": [
+    {
+      "evidence": "delayed airports: APF, ASE, EGE, FLL, HDN, HPN, IAH, MIA, OPF, RIL, SFO, SUA, TEX",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-12-27T10:34:19.591487-06:00",
+  "generated_at_utc": "2026-12-27T16:34:19Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -17,5 +37,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "WATCH"
 }
