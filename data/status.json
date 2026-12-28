@@ -1,14 +1,35 @@
 {
   "counts": {
-    "advisories": 1,
-    "delayed_airports": 0,
-    "findings": 0
+    "advisories": 5,
+    "delayed_airports": 9,
+    "findings": 2
   },
-  "delayed_airports": [],
-  "feed_updated": "Mon Dec 28 08:18:17 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-12-28T02:18:46.607237-06:00",
-  "generated_at_utc": "2026-12-28T08:18:46Z",
+  "delayed_airports": [
+    "APF",
+    "ASE",
+    "EGE",
+    "FLL",
+    "HDN",
+    "MIA",
+    "PHL",
+    "RSW",
+    "SFO"
+  ],
+  "feed_updated": "Mon Dec 28 19:20:46 2026 GMT",
+  "findings": [
+    {
+      "evidence": "Ground Stop Programs: EWR wind; SFO wind",
+      "rule": "ground_stop_keyword",
+      "severity": "critical"
+    },
+    {
+      "evidence": "delayed airports: APF, ASE, EGE, FLL, HDN, MIA, PHL, RSW, SFO",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-12-28T13:21:31.031097-06:00",
+  "generated_at_utc": "2026-12-28T19:21:31Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -17,5 +38,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "GROUND_STOP_PATTERN"
 }
