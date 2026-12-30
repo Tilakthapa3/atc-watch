@@ -1,14 +1,36 @@
 {
   "counts": {
-    "advisories": 2,
-    "delayed_airports": 0,
-    "findings": 0
+    "advisories": 5,
+    "delayed_airports": 5,
+    "findings": 3
   },
-  "delayed_airports": [],
-  "feed_updated": "Wed Dec 30 11:40:26 2026 GMT",
-  "findings": [],
-  "generated_at_ct": "2026-12-30T05:40:37.945787-06:00",
-  "generated_at_utc": "2026-12-30T11:40:37Z",
+  "delayed_airports": [
+    "APF",
+    "FLL",
+    "MIA",
+    "RSW",
+    "SFO"
+  ],
+  "feed_updated": "Wed Dec 30 18:43:52 2026 GMT",
+  "findings": [
+    {
+      "evidence": "Ground Stop Programs: JAC snow or ice",
+      "rule": "ground_stop_keyword",
+      "severity": "critical"
+    },
+    {
+      "evidence": "delayed airports: APF, FLL, MIA, RSW, SFO",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    },
+    {
+      "evidence": "ARTCC centers mentioned: ZJX",
+      "rule": "center_named",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2026-12-30T12:44:26.320728-06:00",
+  "generated_at_utc": "2026-12-30T18:44:26Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -17,5 +39,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "GROUND_STOP_PATTERN"
 }
