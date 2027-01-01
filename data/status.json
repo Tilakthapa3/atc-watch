@@ -1,16 +1,14 @@
 {
   "counts": {
     "advisories": 2,
-    "delayed_airports": 1,
+    "delayed_airports": 0,
     "findings": 0
   },
-  "delayed_airports": [
-    "SFO"
-  ],
-  "feed_updated": "Fri Jan 1 02:01:19 2027 GMT",
+  "delayed_airports": [],
+  "feed_updated": "Fri Jan 1 09:49:49 2027 GMT",
   "findings": [],
-  "generated_at_ct": "2026-12-31T20:01:38.401879-06:00",
-  "generated_at_utc": "2027-01-01T02:01:38Z",
+  "generated_at_ct": "2027-01-01T03:50:43.861436-06:00",
+  "generated_at_utc": "2027-01-01T09:50:43Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
