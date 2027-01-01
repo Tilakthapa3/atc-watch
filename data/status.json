@@ -1,16 +1,29 @@
 {
   "counts": {
-    "advisories": 3,
-    "delayed_airports": 1,
-    "findings": 0
+    "advisories": 4,
+    "delayed_airports": 3,
+    "findings": 2
   },
   "delayed_airports": [
-    "LAS"
+    "ASE",
+    "LAS",
+    "SAN"
   ],
-  "feed_updated": "Fri Jan 1 18:00:01 2027 GMT",
-  "findings": [],
-  "generated_at_ct": "2027-01-01T12:00:23.854289-06:00",
-  "generated_at_utc": "2027-01-01T18:00:23Z",
+  "feed_updated": "Fri Jan 1 23:43:31 2027 GMT",
+  "findings": [
+    {
+      "evidence": "Ground Stop Programs: FLL other; BZN low visibility; SAN thunderstorms",
+      "rule": "ground_stop_keyword",
+      "severity": "critical"
+    },
+    {
+      "evidence": "delayed airports: ASE, LAS, SAN",
+      "rule": "multi_airport_delays",
+      "severity": "elevated"
+    }
+  ],
+  "generated_at_ct": "2027-01-01T17:43:53.169020-06:00",
+  "generated_at_utc": "2027-01-01T23:43:53Z",
   "sources": {
     "nasstatus.faa.gov/api/airport-status-information": true,
     "services.faa.gov/airport/status/ATL": false,
@@ -19,5 +32,5 @@
     "services.faa.gov/airport/status/LAX": false,
     "services.faa.gov/airport/status/ORD": false
   },
-  "verdict": "OK"
+  "verdict": "GROUND_STOP_PATTERN"
 }
